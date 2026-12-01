@@ -14,25 +14,15 @@ x install okteto
 
 ## Code insight
 
-Total: **154,046** lines of code across **883** files in the top 5 languages.
+Total: **154,688** lines of code across **885** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 151,232 | 18,189 | 19,055 | 857 |
+| Go | 151,874 | 18,273 | 19,148 | 859 |
 | Json | 1,382 | 0 | 0 | 1 |
 | Sh | 742 | 157 | 168 | 9 |
 | Yaml | 421 | 5 | 47 | 15 |
 | Dockerfile | 153 | 44 | 27 | 1 |
-
-## OpenSSF Scorecard
-
-Overall score: **4.9 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -42,28 +32,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.25.0-beta.3` (2026-11-05)
-- **Last commit**: 2026-11-30
+- **Latest**: `3.26.0-beta.3` (2026-11-05)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,559 · **Forks**: 325 · **Open issues**: 1,497 · **Contributors**: 86
+- **Stars**: 3,559 · **Forks**: 325 · **Open issues**: 1,497 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 581 · **Merged PRs**: 3451 · **Open PRs**: 11 · **Closed issues**: 1460 · **Open issues**: 37 · **Commits**: 3408
+- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 3 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 45 | 10 | 2 | 4 | 36 |
-| last60d | 2026-10-01 | 10 | 91 | 11 | 7 | 4 | 80 |
-| 90d | 2026-09-01 | 15 | 128 | 11 | 9 | 5 | 115 |
-| last180d | 2026-06-03 | 27 | 210 | 11 | 10 | 5 | 191 |
-| 360d | 2025-12-05 | 49 | 371 | 11 | 10 | 6 | 342 |
-| last720d | 2024-12-10 | 100 | 576 | 11 | 17 | 6 | 522 |
+| 30d | 2026-11-01 | 7 | 65 | 2 | 4 | 2 | 52 |
+| last60d | 2026-10-02 | 11 | 109 | 3 | 9 | 2 | 96 |
+| 90d | 2026-09-02 | 18 | 146 | 3 | 12 | 2 | 131 |
+| last180d | 2026-06-04 | 30 | 229 | 3 | 13 | 2 | 207 |
+| 360d | 2025-12-06 | 52 | 392 | 3 | 13 | 3 | 358 |
+| last720d | 2024-12-11 | 100 | 593 | 3 | 20 | 3 | 533 |
 
 ## Release assets
 
@@ -90,4 +80,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:39:06Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:51:28Z._
