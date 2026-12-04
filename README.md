@@ -42,18 +42,18 @@ Total: **154,688** lines of code across **885** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 3 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
+- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 5 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 7 | 64 | 2 | 4 | 2 | 52 |
-| last60d | 2026-10-03 | 11 | 109 | 3 | 9 | 2 | 96 |
-| 90d | 2026-09-03 | 16 | 145 | 3 | 12 | 2 | 131 |
-| last180d | 2026-06-05 | 28 | 227 | 3 | 13 | 2 | 207 |
-| 360d | 2025-12-07 | 52 | 392 | 3 | 13 | 3 | 358 |
-| last720d | 2024-12-12 | 100 | 589 | 3 | 20 | 3 | 528 |
+| 30d | 2026-11-04 | 7 | 56 | 4 | 4 | 2 | 0 |
+| last60d | 2026-10-05 | 11 | 109 | 5 | 9 | 2 | 0 |
+| 90d | 2026-09-05 | 16 | 144 | 5 | 12 | 2 | 0 |
+| last180d | 2026-06-07 | 28 | 227 | 5 | 13 | 2 | 0 |
+| 360d | 2025-12-09 | 52 | 391 | 5 | 13 | 3 | 0 |
+| last720d | 2024-12-14 | 100 | 588 | 5 | 20 | 3 | 526 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:46:58Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:27:56Z._
