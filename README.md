@@ -24,6 +24,16 @@ Total: **154,688** lines of code across **885** files in the top 5 languages.
 | Yaml | 421 | 5 | 47 | 15 |
 | Dockerfile | 153 | 44 | 27 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/okteto/okteto>
@@ -42,18 +52,18 @@ Total: **154,688** lines of code across **885** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 5 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
+- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 6 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 7 | 56 | 4 | 4 | 2 | 0 |
-| last60d | 2026-10-05 | 11 | 109 | 5 | 9 | 2 | 0 |
-| 90d | 2026-09-05 | 16 | 144 | 5 | 12 | 2 | 0 |
-| last180d | 2026-06-07 | 28 | 227 | 5 | 13 | 2 | 0 |
-| 360d | 2025-12-09 | 52 | 391 | 5 | 13 | 3 | 0 |
-| last720d | 2024-12-14 | 100 | 588 | 5 | 20 | 3 | 526 |
+| 30d | 2026-11-05 | 5 | 54 | 5 | 4 | 2 | 52 |
+| last60d | 2026-10-06 | 11 | 101 | 6 | 9 | 2 | 96 |
+| 90d | 2026-09-06 | 16 | 144 | 6 | 12 | 2 | 131 |
+| last180d | 2026-06-08 | 28 | 226 | 6 | 13 | 2 | 207 |
+| 360d | 2025-12-10 | 52 | 391 | 6 | 13 | 3 | 358 |
+| last720d | 2024-12-15 | 100 | 588 | 6 | 20 | 3 | 526 |
 
 ## Release assets
 
@@ -80,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:27:56Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:02:17Z._
