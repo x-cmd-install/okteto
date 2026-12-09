@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,558 · **Forks**: 325 · **Open issues**: 1,497 · **Contributors**: 87
+- **Stars**: 3,558 · **Forks**: 325 · **Open issues**: 1,498 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 7 · **Closed issues**: 1463 · **Open issues**: 34 · **Commits**: 3424
+- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 10 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 52 | 6 | 3 | 2 | 44 |
-| last60d | 2026-10-09 | 10 | 95 | 7 | 9 | 2 | 85 |
-| 90d | 2026-09-09 | 14 | 137 | 7 | 12 | 2 | 121 |
-| last180d | 2026-06-11 | 28 | 219 | 7 | 13 | 2 | 197 |
-| 360d | 2025-12-13 | 52 | 387 | 7 | 13 | 3 | 353 |
-| last720d | 2024-12-18 | 100 | 584 | 7 | 20 | 3 | 524 |
+| 30d | 2026-11-09 | 3 | 51 | 9 | 3 | 3 | 44 |
+| last60d | 2026-10-10 | 10 | 95 | 10 | 9 | 3 | 85 |
+| 90d | 2026-09-10 | 14 | 135 | 10 | 12 | 3 | 121 |
+| last180d | 2026-06-12 | 28 | 218 | 10 | 13 | 3 | 197 |
+| 360d | 2025-12-14 | 52 | 387 | 10 | 13 | 4 | 353 |
+| last720d | 2024-12-19 | 100 | 583 | 10 | 20 | 4 | 519 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:15:38Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:37Z._
