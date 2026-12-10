@@ -14,11 +14,11 @@ x install okteto
 
 ## Code insight
 
-Total: **154,688** lines of code across **885** files in the top 5 languages.
+Total: **155,023** lines of code across **888** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 151,874 | 18,273 | 19,148 | 859 |
+| Go | 152,209 | 18,394 | 19,215 | 862 |
 | Json | 1,382 | 0 | 0 | 1 |
 | Sh | 742 | 157 | 168 | 9 |
 | Yaml | 421 | 5 | 47 | 15 |
@@ -42,44 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.26.0-beta.3` (2026-11-05)
-- **Last commit**: 2026-12-01
+- **Latest**: `3.26.0-beta.5` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,558 · **Forks**: 325 · **Open issues**: 1,498 · **Contributors**: 87
+- **Stars**: 3,557 · **Forks**: 325 · **Open issues**: 1,498 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 584 · **Merged PRs**: 3472 · **Open PRs**: 10 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3424
+- **Releases**: 587 · **Merged PRs**: 3481 · **Open PRs**: 5 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3431
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 51 | 9 | 3 | 3 | 44 |
-| last60d | 2026-10-10 | 10 | 95 | 10 | 9 | 3 | 85 |
-| 90d | 2026-09-10 | 14 | 135 | 10 | 12 | 3 | 121 |
-| last180d | 2026-06-12 | 28 | 218 | 10 | 13 | 3 | 197 |
-| 360d | 2025-12-14 | 52 | 387 | 10 | 13 | 4 | 353 |
-| last720d | 2024-12-19 | 100 | 583 | 10 | 20 | 4 | 519 |
+| 30d | 2026-11-10 | 6 | 58 | 4 | 3 | 3 | 51 |
+| last60d | 2026-10-11 | 13 | 104 | 5 | 9 | 3 | 92 |
+| 90d | 2026-09-11 | 17 | 144 | 5 | 12 | 3 | 128 |
+| last180d | 2026-06-13 | 31 | 227 | 5 | 13 | 3 | 204 |
+| 360d | 2025-12-15 | 55 | 396 | 5 | 13 | 4 | 360 |
+| last720d | 2024-12-20 | 100 | 592 | 5 | 20 | 4 | 524 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest](https://github.com/okteto/okteto/releases/download/3.25.0/latest) | 7 B | `other` |
-| [okteto-Darwin-arm64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-arm64) | 109.1 MiB | `native/darwin/arm64` |
-| [okteto-Darwin-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
-| [okteto-Darwin-x86_64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-x86_64) | 115.6 MiB | `native/darwin/x64` |
-| [okteto-Darwin-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-x86_64.sha256) | 91 B | `native/darwin/x64` |
-| [okteto-Linux-arm64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-arm64) | 104.8 MiB | `native/linux/arm64` |
-| [okteto-Linux-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-arm64.sha256) | 89 B | `native/linux/arm64` |
-| [okteto-Linux-x86_64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64) | 112.1 MiB | `native/linux/x64` |
-| [okteto-Linux-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64.sha256) | 90 B | `native/linux/x64` |
-| [okteto.exe](https://github.com/okteto/okteto/releases/download/3.25.0/okteto.exe) | 115.0 MiB | `other` |
-| [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto.exe.sha256) | 81 B | `other` |
+| [latest](https://github.com/okteto/okteto/releases/download/3.26.0/latest) | 7 B | `other` |
+| [okteto-Darwin-arm64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64) | 108.5 MiB | `native/darwin/arm64` |
+| [okteto-Darwin-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
+| [okteto-Darwin-x86_64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64) | 115.0 MiB | `native/darwin/x64` |
+| [okteto-Darwin-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64.sha256) | 91 B | `native/darwin/x64` |
+| [okteto-Linux-arm64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64) | 104.3 MiB | `native/linux/arm64` |
+| [okteto-Linux-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64.sha256) | 89 B | `native/linux/arm64` |
+| [okteto-Linux-x86_64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64) | 111.4 MiB | `native/linux/x64` |
+| [okteto-Linux-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64.sha256) | 90 B | `native/linux/x64` |
+| [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
+| [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:37Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:02:02Z._

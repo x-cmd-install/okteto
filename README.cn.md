@@ -14,11 +14,11 @@ x install okteto
 
 ## 代码洞察
 
-合计: **154,688** 行代码（覆盖前 5 种语言、共 **885** 个文件）。
+合计: **155,023** 行代码（覆盖前 5 种语言、共 **888** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 151,874 | 18,273 | 19,148 | 859 |
+| Go | 152,209 | 18,394 | 19,215 | 862 |
 | Json | 1,382 | 0 | 0 | 1 |
 | Sh | 742 | 157 | 168 | 9 |
 | Yaml | 421 | 5 | 47 | 15 |
@@ -42,44 +42,44 @@ x install okteto
 
 ## 发布
 
-- **最新版本**: `3.26.0-beta.3` (2026-11-05)
-- **最近提交**: 2026-12-01
+- **最新版本**: `3.26.0-beta.5` (2026-12-10)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 3,558 · **Fork**: 325 · **开放 issue**: 1,498 · **贡献者**: 87
+- **Star**: 3,557 · **Fork**: 325 · **开放 issue**: 1,498 · **贡献者**: 87
 
 ## 累计统计
 
-- **发布数**: 584 · **已合并 PR**: 3472 · **开放 PR**: 10 · **已关闭 issue**: 1463 · **开放 issue**: 35 · **提交数**: 3424
+- **发布数**: 587 · **已合并 PR**: 3481 · **开放 PR**: 5 · **已关闭 issue**: 1463 · **开放 issue**: 35 · **提交数**: 3431
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 51 | 9 | 3 | 3 | 44 |
-| last60d | 2026-10-10 | 10 | 95 | 10 | 9 | 3 | 85 |
-| 90d | 2026-09-10 | 14 | 135 | 10 | 12 | 3 | 121 |
-| last180d | 2026-06-12 | 28 | 218 | 10 | 13 | 3 | 197 |
-| 360d | 2025-12-14 | 52 | 387 | 10 | 13 | 4 | 353 |
-| last720d | 2024-12-19 | 100 | 583 | 10 | 20 | 4 | 519 |
+| 30d | 2026-11-10 | 6 | 58 | 4 | 3 | 3 | 51 |
+| last60d | 2026-10-11 | 13 | 104 | 5 | 9 | 3 | 92 |
+| 90d | 2026-09-11 | 17 | 144 | 5 | 12 | 3 | 128 |
+| last180d | 2026-06-13 | 31 | 227 | 5 | 13 | 3 | 204 |
+| 360d | 2025-12-15 | 55 | 396 | 5 | 13 | 4 | 360 |
+| last720d | 2024-12-20 | 100 | 592 | 5 | 20 | 4 | 524 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [latest](https://github.com/okteto/okteto/releases/download/3.25.0/latest) | 7 B | `other` |
-| [okteto-Darwin-arm64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-arm64) | 109.1 MiB | `native/darwin/arm64` |
-| [okteto-Darwin-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
-| [okteto-Darwin-x86_64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-x86_64) | 115.6 MiB | `native/darwin/x64` |
-| [okteto-Darwin-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-x86_64.sha256) | 91 B | `native/darwin/x64` |
-| [okteto-Linux-arm64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-arm64) | 104.8 MiB | `native/linux/arm64` |
-| [okteto-Linux-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-arm64.sha256) | 89 B | `native/linux/arm64` |
-| [okteto-Linux-x86_64](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64) | 112.1 MiB | `native/linux/x64` |
-| [okteto-Linux-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64.sha256) | 90 B | `native/linux/x64` |
-| [okteto.exe](https://github.com/okteto/okteto/releases/download/3.25.0/okteto.exe) | 115.0 MiB | `other` |
-| [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.25.0/okteto.exe.sha256) | 81 B | `other` |
+| [latest](https://github.com/okteto/okteto/releases/download/3.26.0/latest) | 7 B | `other` |
+| [okteto-Darwin-arm64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64) | 108.5 MiB | `native/darwin/arm64` |
+| [okteto-Darwin-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
+| [okteto-Darwin-x86_64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64) | 115.0 MiB | `native/darwin/x64` |
+| [okteto-Darwin-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64.sha256) | 91 B | `native/darwin/x64` |
+| [okteto-Linux-arm64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64) | 104.3 MiB | `native/linux/arm64` |
+| [okteto-Linux-arm64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64.sha256) | 89 B | `native/linux/arm64` |
+| [okteto-Linux-x86_64](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64) | 111.4 MiB | `native/linux/x64` |
+| [okteto-Linux-x86_64.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64.sha256) | 90 B | `native/linux/x64` |
+| [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
+| [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
 ## 改进这些数据
 
@@ -90,4 +90,4 @@ okteto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T13:07:39Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T17:02:03Z._
