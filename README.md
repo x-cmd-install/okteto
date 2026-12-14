@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.26.0-beta.5` (2026-12-10)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,557 · **Forks**: 325 · **Open issues**: 1,498 · **Contributors**: 87
+- **Stars**: 3,557 · **Forks**: 324 · **Open issues**: 1,498 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 587 · **Merged PRs**: 3482 · **Open PRs**: 11 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3432
+- **Releases**: 587 · **Merged PRs**: 3484 · **Open PRs**: 10 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 50 | 10 | 2 | 3 | 38 |
-| last60d | 2026-10-14 | 13 | 102 | 10 | 9 | 3 | 90 |
-| 90d | 2026-09-14 | 17 | 145 | 11 | 12 | 3 | 125 |
-| last180d | 2026-06-16 | 31 | 227 | 11 | 13 | 3 | 199 |
-| 360d | 2025-12-18 | 55 | 395 | 11 | 13 | 4 | 357 |
-| last720d | 2024-12-23 | 100 | 593 | 11 | 20 | 4 | 525 |
+| 30d | 2026-11-14 | 6 | 52 | 9 | 1 | 3 | 40 |
+| last60d | 2026-10-15 | 13 | 102 | 9 | 9 | 3 | 92 |
+| 90d | 2026-09-15 | 17 | 147 | 10 | 12 | 3 | 127 |
+| last180d | 2026-06-17 | 31 | 227 | 10 | 13 | 3 | 201 |
+| 360d | 2025-12-19 | 55 | 396 | 10 | 13 | 4 | 359 |
+| last720d | 2024-12-24 | 100 | 595 | 10 | 20 | 4 | 527 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:11:15Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:07:20Z._
