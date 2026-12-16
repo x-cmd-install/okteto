@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 113781458,
       "digest": "sha256:1d5dc95668792afc4a781541f639d1456528c106c77ceb566c2bd61e0c0cd838",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:54Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 120568656,
       "digest": "sha256:df7fcd306cfb95920514b305dea61e59e9408827efdfdb229484abf1ba5f8c18",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:55Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 116854946,
       "digest": "sha256:bb39c47ec3fe74ddf9a951334cca69976fe58d35cdb611cfb1870a7d0eb10f94",
-      "download_count": 187,
+      "download_count": 232,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:54Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:fcbdca590ee1ef95899d3039f5044423052d3e945434daf71703a978950a68d0",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:50Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 120017408,
       "digest": "sha256:645dbd44aa0fb4737c2d569075b04d5225fb6b634d91002a49e2de926e883a3f",
-      "download_count": 80,
+      "download_count": 81,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:55Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe"
