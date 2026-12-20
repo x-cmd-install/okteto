@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.26.0-beta.5` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Latest**: `3.26.1-beta.1` (2026-12-10)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,557 · **Forks**: 324 · **Open issues**: 1,498 · **Contributors**: 87
+- **Stars**: 3,556 · **Forks**: 325 · **Open issues**: 1,498 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 587 · **Merged PRs**: 3490 · **Open PRs**: 12 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3439
+- **Releases**: 588 · **Merged PRs**: 3494 · **Open PRs**: 13 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 6 | 51 | 11 | 1 | 3 | 45 |
-| last60d | 2026-10-19 | 13 | 106 | 11 | 9 | 3 | 97 |
-| 90d | 2026-09-19 | 17 | 148 | 12 | 12 | 3 | 132 |
-| last180d | 2026-06-21 | 31 | 230 | 12 | 13 | 3 | 206 |
-| 360d | 2025-12-23 | 54 | 400 | 12 | 13 | 4 | 364 |
-| last720d | 2024-12-28 | 100 | 601 | 12 | 20 | 4 | 532 |
+| 30d | 2026-11-20 | 7 | 47 | 12 | 1 | 3 | 48 |
+| last60d | 2026-10-21 | 14 | 105 | 12 | 9 | 3 | 100 |
+| 90d | 2026-09-21 | 18 | 151 | 13 | 12 | 3 | 135 |
+| last180d | 2026-06-23 | 32 | 229 | 13 | 13 | 3 | 209 |
+| 360d | 2025-12-25 | 55 | 404 | 13 | 13 | 4 | 367 |
+| last720d | 2024-12-30 | 100 | 605 | 13 | 20 | 4 | 535 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:44Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:59Z._
