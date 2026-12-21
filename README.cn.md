@@ -48,7 +48,7 @@ x install okteto
 
 ## 流行度
 
-- **Star**: 3,556 · **Fork**: 325 · **开放 issue**: 1,498 · **贡献者**: 87
+- **Star**: 3,555 · **Fork**: 326 · **开放 issue**: 1,498 · **贡献者**: 87
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install okteto
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 7 | 47 | 12 | 1 | 3 | 48 |
-| last60d | 2026-10-21 | 14 | 105 | 12 | 9 | 3 | 100 |
-| 90d | 2026-09-21 | 18 | 151 | 13 | 12 | 3 | 135 |
-| last180d | 2026-06-23 | 32 | 229 | 13 | 13 | 3 | 209 |
-| 360d | 2025-12-25 | 55 | 404 | 13 | 13 | 4 | 367 |
-| last720d | 2024-12-30 | 100 | 605 | 13 | 20 | 4 | 535 |
+| 30d | 2026-11-21 | 7 | 47 | 12 | 1 | 3 | 36 |
+| last60d | 2026-10-22 | 12 | 103 | 12 | 9 | 3 | 84 |
+| 90d | 2026-09-22 | 18 | 151 | 13 | 12 | 3 | 131 |
+| last180d | 2026-06-24 | 32 | 228 | 13 | 13 | 3 | 200 |
+| 360d | 2025-12-26 | 55 | 404 | 13 | 13 | 4 | 367 |
+| last720d | 2024-12-31 | 100 | 605 | 13 | 20 | 4 | 535 |
 
 ## Release 资产
 
@@ -81,6 +81,16 @@ x install okteto
 | [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
 | [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/okteto) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `3.26.0` | ✅ latest |
+| Nix unstable | `3.26.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.26.0` | ✅ latest |
+
 ## 改进这些数据
 
 okteto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `okteto` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +100,4 @@ okteto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:50:00Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:18:03Z._
