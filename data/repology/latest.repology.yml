@@ -1,9 +1,20 @@
+- repo: nix_stable_24_11
+  srcname: okteto
+  visiblename: okteto
+  version: 3.1.0
+  origversion: null
+  status: outdated
+  summary: Develop your applications directly in your Kubernetes Cluster
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: okteto
   binname: okteto
   visiblename: okteto
-  version: 3.25.0
-  origversion: 3.25.0-1
+  version: 3.26.0
+  origversion: 3.26.0-1
   status: newest
   summary: Build better applications by developing and testing your code directly in Kubernetes
   maintainers:
@@ -38,7 +49,7 @@
 - repo: homebrew
   srcname: okteto
   visiblename: okteto
-  version: 3.25.0
+  version: 3.26.0
   origversion: null
   status: newest
   summary: Build better apps by developing and testing code directly in Kubernetes
@@ -53,17 +64,6 @@
   srcname: okteto
   visiblename: okteto
   version: 2.26.1
-  origversion: null
-  status: outdated
-  summary: Develop your applications directly in your Kubernetes Cluster
-  maintainers:
-    - wentworth@outlook.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: okteto
-  visiblename: okteto
-  version: 3.1.0
   origversion: null
   status: outdated
   summary: Develop your applications directly in your Kubernetes Cluster
@@ -104,10 +104,21 @@
     - wentworth@outlook.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: okteto
   visiblename: okteto
   version: 3.25.0
+  origversion: null
+  status: outdated
+  summary: Develop your applications directly in your Kubernetes Cluster
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: okteto
+  visiblename: okteto
+  version: 3.26.0
   origversion: null
   status: newest
   summary: Develop your applications directly in your Kubernetes Cluster
@@ -126,8 +137,8 @@
     - okteto-fish-completion
     - okteto-zsh-completion
   visiblename: okteto
-  version: 3.25.0
-  origversion: 3.25.0-1.1
+  version: 3.26.0
+  origversion: 3.26.0-1.1
   status: newest
   summary: Develop your applications directly in your Kubernetes Cluster
   licenses:
@@ -138,7 +149,7 @@
   subrepo: main
   binname: okteto
   visiblename: okteto
-  version: 3.25.0
+  version: 3.26.0
   origversion: null
   status: newest
   licenses:
