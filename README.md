@@ -14,14 +14,14 @@ x install okteto
 
 ## Code insight
 
-Total: **155,697** lines of code across **888** files in the top 5 languages.
+Total: **157,002** lines of code across **888** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 152,883 | 18,478 | 19,336 | 862 |
-| Json | 1,382 | 0 | 0 | 1 |
+| Go | 154,168 | 18,614 | 19,552 | 862 |
+| Json | 1,400 | 0 | 0 | 1 |
 | Sh | 742 | 157 | 168 | 9 |
-| Yaml | 421 | 5 | 47 | 15 |
+| Yaml | 423 | 5 | 47 | 15 |
 | Dockerfile | 153 | 44 | 27 | 1 |
 
 ## OpenSSF Scorecard
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.26.1-beta.1` (2026-12-10)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 11
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 588 · **Merged PRs**: 3495 · **Open PRs**: 12 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3443
+- **Releases**: 588 · **Merged PRs**: 3496 · **Open PRs**: 9 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3444
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 7 | 48 | 11 | 1 | 3 | 37 |
-| last60d | 2026-10-23 | 12 | 103 | 11 | 9 | 3 | 85 |
-| 90d | 2026-09-23 | 18 | 152 | 12 | 12 | 3 | 132 |
-| last180d | 2026-06-25 | 32 | 229 | 12 | 13 | 3 | 201 |
-| 360d | 2025-12-27 | 55 | 405 | 12 | 13 | 4 | 368 |
-| last720d | 2025-01-01 | 100 | 606 | 12 | 20 | 4 | 536 |
+| 30d | 2026-11-23 | 7 | 45 | 8 | 1 | 2 | 38 |
+| last60d | 2026-10-24 | 12 | 103 | 8 | 9 | 3 | 86 |
+| 90d | 2026-09-24 | 18 | 151 | 9 | 12 | 3 | 133 |
+| last180d | 2026-06-26 | 31 | 229 | 9 | 13 | 3 | 202 |
+| 360d | 2025-12-28 | 55 | 406 | 9 | 13 | 4 | 369 |
+| last720d | 2025-01-02 | 100 | 606 | 9 | 20 | 4 | 537 |
 
 ## Release assets
 
@@ -81,6 +81,16 @@ Lowest-scoring checks:
 | [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
 | [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/okteto). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.26.0` | ✅ latest |
+| Nix unstable | `3.26.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.26.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `okteto` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +100,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:46:15Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:05:03Z._
