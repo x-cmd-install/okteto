@@ -48,22 +48,22 @@ x install okteto
 
 ## 流行度
 
-- **Star**: 3,555 · **Fork**: 326 · **开放 issue**: 1,498 · **贡献者**: 87
+- **Star**: 3,555 · **Fork**: 328 · **开放 issue**: 1,498 · **贡献者**: 87
 
 ## 累计统计
 
-- **发布数**: 588 · **已合并 PR**: 3496 · **开放 PR**: 9 · **已关闭 issue**: 1463 · **开放 issue**: 35 · **提交数**: 3444
+- **发布数**: 588 · **已合并 PR**: 3496 · **开放 PR**: 13 · **已关闭 issue**: 1463 · **开放 issue**: 35 · **提交数**: 3444
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 7 | 45 | 8 | 1 | 2 | 38 |
-| last60d | 2026-10-24 | 12 | 103 | 8 | 9 | 3 | 86 |
-| 90d | 2026-09-24 | 18 | 151 | 9 | 12 | 3 | 133 |
-| last180d | 2026-06-26 | 31 | 229 | 9 | 13 | 3 | 202 |
-| 360d | 2025-12-28 | 55 | 406 | 9 | 13 | 4 | 369 |
-| last720d | 2025-01-02 | 100 | 606 | 9 | 20 | 4 | 537 |
+| 30d | 2026-11-24 | 7 | 43 | 12 | 0 | 2 | 38 |
+| last60d | 2026-10-25 | 12 | 103 | 12 | 9 | 3 | 86 |
+| 90d | 2026-09-25 | 18 | 149 | 13 | 12 | 3 | 133 |
+| last180d | 2026-06-27 | 31 | 229 | 13 | 13 | 3 | 202 |
+| 360d | 2025-12-29 | 55 | 406 | 13 | 13 | 4 | 369 |
+| last720d | 2025-01-03 | 100 | 605 | 13 | 20 | 4 | 536 |
 
 ## Release 资产
 
@@ -81,16 +81,6 @@ x install okteto
 | [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
 | [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/okteto) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `3.26.0` | ✅ latest |
-| Nix unstable | `3.26.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.26.0` | ✅ latest |
-
 ## 改进这些数据
 
 okteto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `okteto` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +90,4 @@ okteto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T07:05:04Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:13:09Z._

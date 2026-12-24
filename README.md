@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,555 · **Forks**: 326 · **Open issues**: 1,498 · **Contributors**: 87
+- **Stars**: 3,555 · **Forks**: 328 · **Open issues**: 1,498 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 588 · **Merged PRs**: 3496 · **Open PRs**: 9 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3444
+- **Releases**: 588 · **Merged PRs**: 3496 · **Open PRs**: 13 · **Closed issues**: 1463 · **Open issues**: 35 · **Commits**: 3444
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 7 | 45 | 8 | 1 | 2 | 38 |
-| last60d | 2026-10-24 | 12 | 103 | 8 | 9 | 3 | 86 |
-| 90d | 2026-09-24 | 18 | 151 | 9 | 12 | 3 | 133 |
-| last180d | 2026-06-26 | 31 | 229 | 9 | 13 | 3 | 202 |
-| 360d | 2025-12-28 | 55 | 406 | 9 | 13 | 4 | 369 |
-| last720d | 2025-01-02 | 100 | 606 | 9 | 20 | 4 | 537 |
+| 30d | 2026-11-24 | 7 | 43 | 12 | 0 | 2 | 38 |
+| last60d | 2026-10-25 | 12 | 103 | 12 | 9 | 3 | 86 |
+| 90d | 2026-09-25 | 18 | 149 | 13 | 12 | 3 | 133 |
+| last180d | 2026-06-27 | 31 | 229 | 13 | 13 | 3 | 202 |
+| 360d | 2025-12-29 | 55 | 406 | 13 | 13 | 4 | 369 |
+| last720d | 2025-01-03 | 100 | 605 | 13 | 20 | 4 | 536 |
 
 ## Release assets
 
@@ -81,16 +81,6 @@ Lowest-scoring checks:
 | [okteto.exe](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe) | 114.5 MiB | `other` |
 | [okteto.exe.sha256](https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/okteto). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.26.0` | ✅ latest |
-| Nix unstable | `3.26.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.26.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `okteto` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:05:03Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:13:08Z._
