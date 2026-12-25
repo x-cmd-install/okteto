@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 113781458,
       "digest": "sha256:1d5dc95668792afc4a781541f639d1456528c106c77ceb566c2bd61e0c0cd838",
-      "download_count": 149,
+      "download_count": 168,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:54Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:6a3a953702002e3b3fcb768df77054d95c1449969be346783660973f047aa128",
-      "download_count": 121,
+      "download_count": 122,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:50Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 120568656,
       "digest": "sha256:df7fcd306cfb95920514b305dea61e59e9408827efdfdb229484abf1ba5f8c18",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:55Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:886bf1f9b342ea3ade5fceed5d2533f8c72ef79d128db575f595c98d0e6a31f5",
-      "download_count": 118,
+      "download_count": 119,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:49Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 109314210,
       "digest": "sha256:417e688a7a8b4acf7d1138c89161c38ffe9fd94f96e5d5bb8d1e7cfdddaf7a43",
-      "download_count": 168,
+      "download_count": 186,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:55Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 116854946,
       "digest": "sha256:bb39c47ec3fe74ddf9a951334cca69976fe58d35cdb611cfb1870a7d0eb10f94",
-      "download_count": 635,
+      "download_count": 691,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:54Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:fcbdca590ee1ef95899d3039f5044423052d3e945434daf71703a978950a68d0",
-      "download_count": 48,
+      "download_count": 50,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:50Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 120017408,
       "digest": "sha256:645dbd44aa0fb4737c2d569075b04d5225fb6b634d91002a49e2de926e883a3f",
-      "download_count": 329,
+      "download_count": 361,
       "created_at": "2026-12-10T15:55:49Z",
       "updated_at": "2026-12-10T15:55:55Z",
       "browser_download_url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe"
