@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 7 | 42 | 13 | 0 | 2 | 39 |
-| last60d | 2026-10-26 | 12 | 99 | 13 | 7 | 3 | 87 |
-| 90d | 2026-09-26 | 18 | 150 | 14 | 9 | 3 | 134 |
-| last180d | 2026-06-28 | 31 | 230 | 14 | 13 | 3 | 203 |
-| 360d | 2025-12-30 | 55 | 407 | 14 | 13 | 4 | 370 |
-| last720d | 2025-01-04 | 100 | 606 | 14 | 20 | 4 | 537 |
+| 30d | 2026-11-26 | 7 | 40 | 13 | 0 | 1 | 39 |
+| last60d | 2026-10-27 | 12 | 98 | 13 | 7 | 3 | 87 |
+| 90d | 2026-09-27 | 18 | 150 | 14 | 9 | 3 | 134 |
+| last180d | 2026-06-29 | 31 | 229 | 14 | 13 | 3 | 203 |
+| 360d | 2025-12-31 | 55 | 406 | 14 | 13 | 4 | 370 |
+| last720d | 2025-01-05 | 100 | 606 | 14 | 20 | 4 | 537 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:56:17Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:33Z._
