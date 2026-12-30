@@ -14,11 +14,11 @@ x install okteto
 
 ## Code insight
 
-Total: **157,513** lines of code across **893** files in the top 5 languages.
+Total: **158,706** lines of code across **896** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 154,679 | 18,696 | 19,631 | 867 |
+| Go | 155,872 | 18,814 | 19,722 | 870 |
 | Json | 1,400 | 0 | 0 | 1 |
 | Sh | 742 | 157 | 168 | 9 |
 | Yaml | 423 | 5 | 47 | 15 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.26.1-beta.1` (2026-12-10)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,556 · **Forks**: 329 · **Open issues**: 1,501 · **Contributors**: 87
+- **Stars**: 3,556 · **Forks**: 330 · **Open issues**: 1,501 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 588 · **Merged PRs**: 3502 · **Open PRs**: 20 · **Closed issues**: 1463 · **Open issues**: 38 · **Commits**: 3450
+- **Releases**: 588 · **Merged PRs**: 3508 · **Open PRs**: 19 · **Closed issues**: 1463 · **Open issues**: 38 · **Commits**: 3456
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 7 | 42 | 20 | 0 | 4 | 26 |
-| last60d | 2026-10-30 | 11 | 96 | 20 | 5 | 6 | 80 |
-| 90d | 2026-09-30 | 18 | 146 | 20 | 9 | 6 | 128 |
-| last180d | 2026-07-02 | 29 | 228 | 20 | 13 | 6 | 205 |
-| 360d | 2026-01-03 | 54 | 409 | 20 | 13 | 7 | 372 |
-| last720d | 2025-01-08 | 100 | 606 | 20 | 20 | 7 | 541 |
+| 30d | 2026-11-30 | 7 | 39 | 19 | 0 | 4 | 32 |
+| last60d | 2026-10-31 | 11 | 102 | 19 | 4 | 6 | 86 |
+| 90d | 2026-10-01 | 17 | 148 | 19 | 9 | 6 | 134 |
+| last180d | 2026-07-03 | 27 | 233 | 19 | 13 | 6 | 211 |
+| 360d | 2026-01-04 | 54 | 415 | 19 | 13 | 7 | 378 |
+| last720d | 2025-01-09 | 100 | 605 | 19 | 20 | 7 | 546 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for okteto lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:01:06Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:15:34Z._
